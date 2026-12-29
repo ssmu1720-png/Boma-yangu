@@ -1,0 +1,6 @@
+{
+  "name": "BomaRent",
+  "description": "One Home. Two Sides. Total Transparency. Kenya's dual-sided rent management and post-allocation system built for private estates and Affordable Housing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
